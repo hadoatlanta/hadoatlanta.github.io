@@ -59,9 +59,9 @@ title = '2013 Honda Accord LX'
   - J35Y1 **_2.09 gal_**.
   - J35Y2 **_2.03 gal_**.
 
-| Mile | Date |
-| :--- | ---- |
-| -    | -    |
+| Mile  | Date         |
+| :---- | ------------ |
+| 78000 | Nov 15, 2026 |
 
 ## Suspension
 
@@ -87,6 +87,14 @@ title = '2013 Honda Accord LX'
 | :----- | -------------- |
 | 66,500 | April 10, 2026 |
 
+
+## PCV Valve
+
+- https://www.amazon.com/dp/B00KTL3MJG.
+
+| Type            | Mile  | Date         |
+| :-------------- | :---- | ------------ |
+| Oil Consumption | 77000 | Nov 07, 2026 |
 
 ## Engine Oil & Engine Oil Filter
 
