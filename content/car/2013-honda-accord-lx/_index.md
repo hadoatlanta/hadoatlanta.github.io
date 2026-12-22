@@ -83,9 +83,10 @@ title = '2013 Honda Accord LX'
   - Rear - 32psi.
   - Spare - 60psi.
 
-| Mile   | Date           |
-| :----- | -------------- |
-| 66,500 | April 10, 2026 |
+| Mile   | Date              |
+| :----- | ----------------- |
+| 80,300 | December 21, 2026 |
+| 66,500 | April 10, 2026    |
 
 
 ## PCV Valve
@@ -113,8 +114,9 @@ title = '2013 Honda Accord LX'
 - [Engine Oil - 0W-20](- [Engine Oil - 0W-20](https://www.walmart.com/ip/Super-Tech-Advanced-High-Mileage-Full-Synthetic-SAE-0W-20-Motor-Oil-5-Quarts/5108695323).
 - [Engine Oil Filter](https://www.walmart.com/ip/Super-Tech-ST6607-10K-Mile-Spin-On-Motor-Oil-Filter-Fits-Honda-and-Infiniti-Vehicles-Fits-select-1998-2023-NISSAN-ALTIMA-2002-2023-HONDA-CR-V/506906164).
 
-| Mile   | Date             |
-| :----- | ---------------- |
-| 76,200 | October 18, 2026 |
-| 71,500 | August 23, 2026  |
-| 66,500 | April 10, 2026   |
+| Mile   | Date              |
+| :----- | ----------------- |
+| 80,300 | December 21, 2026 |
+| 76,200 | October 18, 2026  |
+| 71,500 | August 23, 2026   |
+| 66,500 | April 10, 2026    |
